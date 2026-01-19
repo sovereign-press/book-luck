@@ -1,10 +1,10 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  19 JAN 2026 17:06
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  19 JAN 2026 17:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/Users/hongjan/Documents/book-from-beijing-with-love/book-from-beijing-with-love
-(/Users/hongjan/Documents/book-from-beijing-with-love/book-from-beijing-with-love.tex
+**/Users/hongjan/Documents/book-lawyer-lawyer/book-lawyer-lawyer
+(/Users/hongjan/Documents/book-lawyer-lawyer/book-lawyer-lawyer.tex
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/book.cls
@@ -625,10 +625,10 @@ Package tocloft Info: The document has chapter divisions on input line 51.
 Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
 )
 \@indexfile=\write3
-\openout3 = `book-from-beijing-with-love.idx'.
+\openout3 = `book-lawyer-lawyer.idx'.
 
 
-Writing index file book-from-beijing-with-love.idx
+Writing index file book-lawyer-lawyer.idx
 (/usr/local/texlive/2025/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box92
@@ -998,8 +998,8 @@ LaTeX Info: Redefining \addtolength on input line 81.
 \stackedbox=\box137
 \@centerbox=\box138
 \c@ROWcellindex@=\count393
-) (out/../styles/movie-script.tex)) (out/book-from-beijing-with-love.aux)
-\openout1 = `book-from-beijing-with-love.aux'.
+) (out/../styles/movie-script.tex)) (out/book-lawyer-lawyer.aux)
+\openout1 = `book-lawyer-lawyer.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
 LaTeX Font Info:    ... okay on input line 29.
@@ -1135,15 +1135,15 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
 (Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 53.
 
-(out/book-from-beijing-with-love.toc)
+(out/book-lawyer-lawyer.toc)
 \tf@toc=\write5
-\openout5 = `book-from-beijing-with-love.toc'.
+\openout5 = `book-lawyer-lawyer.toc'.
 
 
 
 [4] (./chapters/characters.tex)
 
-[5] (./wip/script-ruby-movie.tex
+[5] (./chapters/main-play.tex
 
 LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it' undefined
 (Font)              using `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n' instead on input line 1.
@@ -1151,6 +1151,11 @@ LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it'
 
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/m/it' undefined
 (Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 1.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 27--28
+[][] [] [] []\TU/BabelStoneHan(0)/m/n/10 ，| [] []，| [] [] [] []，| [] []。| [] [] [] [] [] [] []，| [] [] []
+ []
 
 
 
@@ -1183,11 +1188,6 @@ LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/m/it' undefined
 [19]
 
 [20]
-Overfull \hbox (221.25334pt too wide) in paragraph at lines 634--634
-[]$[]$ 
- []
-
-
 
 [21]
 
@@ -1232,11 +1232,6 @@ Overfull \hbox (221.25334pt too wide) in paragraph at lines 634--634
 [41]
 
 [42]
-Overfull \hbox (261.25334pt too wide) in paragraph at lines 1530--1530
-[]$[]$ 
- []
-
-
 
 [43]
 
@@ -1257,6 +1252,11 @@ Overfull \hbox (261.25334pt too wide) in paragraph at lines 1530--1530
 [51]
 
 [52]
+Underfull \hbox (badness 4752) in paragraph at lines 1934--1935
+[]\TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/10 I [] [] [] [] [] [] []!I [] [] [] [] [] [] []!!I [] [] [] [] [] [] []!!!I [] [] [] [] [] [] []!!!!I
+ []
+
+
 
 [53]
 
@@ -1309,11 +1309,6 @@ Overfull \hbox (261.25334pt too wide) in paragraph at lines 1530--1530
 [77]
 
 [78]
-Overfull \hbox (171.25334pt too wide) in paragraph at lines 2915--2915
-[]$[]$ 
- []
-
-) (out/book-from-beijing-with-love.ind)
 
 [79]
 
@@ -1321,7 +1316,61 @@ Overfull \hbox (171.25334pt too wide) in paragraph at lines 2915--2915
 
 [81]
 
-[82] (out/book-from-beijing-with-love.aux)
+[82]
+
+[83]
+
+[84]
+
+[85]
+
+[86]
+
+[87]
+
+[88]
+
+[89]
+
+[90]
+
+[91]
+
+[92]
+
+[93]
+
+[94]
+
+[95]
+
+[96]
+
+[97]
+
+[98]
+
+[99]
+
+[100]
+
+[101]
+
+[102]
+
+[103]
+
+[104]
+
+[105]) (out/book-lawyer-lawyer.ind)
+
+[106]
+
+[107]
+
+[108]
+
+[109] (out/book-lawyer-lawyer.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/08/05>
@@ -1332,12 +1381,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 32165 strings out of 473832
- 788983 string characters out of 5729481
- 1381696 words of memory out of 5000000
- 54653 multiletter control sequences out of 15000+600000
+ 32125 strings out of 473832
+ 786008 string characters out of 5729481
+ 1331647 words of memory out of 5000000
+ 54614 multiletter control sequences out of 15000+600000
  570935 words of font info for 115 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 121i,12n,123p,4374b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 121i,12n,123p,2381b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/book-from-beijing-with-love.pdf (82 pages).
+Output written on out/book-lawyer-lawyer.pdf (109 pages).

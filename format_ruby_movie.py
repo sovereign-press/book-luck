@@ -3,8 +3,8 @@
 
 Usage:
   python3 format_ruby_movie.py \
-    /Users/hongjan/Documents/book-from-beijing-with-love/wip/ruby.tex \
-    /Users/hongjan/Documents/book-from-beijing-with-love/wip/script-ruby-movie.tex
+    /Users/hongjan/Documents/book-lawyer-lawyer/wip/1.add-ruby.tex \
+    /Users/hongjan/Documents/book-lawyer-lawyer/wip/2.run-python-script.tex
 """
 
 from __future__ import annotations
@@ -16,7 +16,7 @@ from pathlib import Path
 
 RUBY_RE = re.compile(r"\\ruby\{([^}]*)\}\{[^}]*\}")
 SKIP_RE = re.compile(
-    r"^(周星馳-國產凌凌漆|\s*由 Admin|\s*Admin 在|\s*Admin$|\s*文章數|\s*注冊日期|\s*LIKEDISLIKE|\s*回復：)"
+    r"^(周星馳-|\s*由 Admin|\s*Admin 在|\s*Admin$|\s*文章數|\s*注冊日期|\s*LIKEDISLIKE|\s*回復：)"
 )
 STAGE_NAMES = {"外景", "內景", "場景"}
 
