@@ -1,10 +1,10 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  19 JAN 2026 17:21
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.3.29)  24 JAN 2026 19:33
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/Users/hongjan/Documents/book-lawyer-lawyer/book-lawyer-lawyer
-(/Users/hongjan/Documents/book-lawyer-lawyer/book-lawyer-lawyer.tex
+**/Users/hongjan/Documents/book-luck/luck
+(/Users/hongjan/Documents/book-luck/luck.tex
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/book.cls
@@ -625,10 +625,10 @@ Package tocloft Info: The document has chapter divisions on input line 51.
 Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
 )
 \@indexfile=\write3
-\openout3 = `book-lawyer-lawyer.idx'.
+\openout3 = `luck.idx'.
 
 
-Writing index file book-lawyer-lawyer.idx
+Writing index file luck.idx
 (/usr/local/texlive/2025/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box92
@@ -998,8 +998,9 @@ LaTeX Info: Redefining \addtolength on input line 81.
 \stackedbox=\box137
 \@centerbox=\box138
 \c@ROWcellindex@=\count393
-) (out/../styles/movie-script.tex)) (out/book-lawyer-lawyer.aux)
-\openout1 = `book-lawyer-lawyer.aux'.
+) (out/../styles/movie-script.tex))
+No file luck.aux.
+\openout1 = `luck.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
 LaTeX Font Info:    ... okay on input line 29.
@@ -1017,7 +1018,6 @@ LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
 LaTeX Font Info:    ... okay on input line 29.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
 LaTeX Font Info:    ... okay on input line 29.
-
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
 *geometry* verbose mode - [ preamble ] result:
@@ -1135,43 +1135,72 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/b/n' undefined
 (Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 53.
 
-(out/book-lawyer-lawyer.toc)
+No file luck.toc.
 \tf@toc=\write5
-\openout5 = `book-lawyer-lawyer.toc'.
+\openout5 = `luck.toc'.
 
 
 
-[4] (./chapters/characters.tex)
+[4] (./chapters/1.tex
 
-[5] (./chapters/main-play.tex
+[5]
+Chapter 1.
 
-LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it' undefined
+LaTeX Font Warning: Font shape `TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n' undefined
 (Font)              using `TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/n' instead on input line 1.
 
 
-LaTeX Font Warning: Font shape `TU/BabelStoneHan(0)/m/it' undefined
-(Font)              using `TU/BabelStoneHan(0)/m/n' instead on input line 1.
 
+[6
 
-Underfull \hbox (badness 10000) in paragraph at lines 27--28
-[][] [] [] []\TU/BabelStoneHan(0)/m/n/10 ，| [] []，| [] [] [] []，| [] []。| [] [] [] [] [] [] []，| [] [] []
+]
+Underfull \hbox (badness 1142) in paragraph at lines 17--18
+[]\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 What follows are 33 rules you can start applying immediately.
  []
 
 
 
-[6]
-
 [7]
+./chapters/1.tex:58: Undefined control sequence.
+l.58 ...ace area where luck can land. (Watch: \url
+                                                  {https://www.youtube.com/s...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Underfull \hbox (badness 3396) in paragraph at lines 58--59
+[]\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 The person who regularly attends meetups, confer-
+ []
+
+
+Underfull \hbox (badness 1762) in paragraph at lines 58--59
+\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 ing the surface area where luck can land. (Watch:
+ []
+
+
 
 [8]
 
 [9]
+Underfull \hbox (badness 2426) in paragraph at lines 84--85
+\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 hire, a consultant, a collaborator) your presence in
+ []
+
+
 
 [10]
 
 [11]
 
 [12]
+Underfull \hbox (badness 2717) in paragraph at lines 160--161
+\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 ing and healthcare becomes the obvious choice for
+ []
+
+
 
 [13]
 
@@ -1180,16 +1209,31 @@ Underfull \hbox (badness 10000) in paragraph at lines 27--28
 [15]
 
 [16]
+Underfull \vbox (badness 1117) has occurred while \output is active []
+
+
 
 [17]
+Underfull \hbox (badness 2005) in paragraph at lines 266--267
+[]\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 Alexander Fleming discovered penicillin because his
+ []
+
+
 
 [18]
 
 [19]
+Underfull \hbox (badness 1895) in paragraph at lines 318--319
+\TU/JyutcitziWithSourceHanSerifTCRegular(0)/b/n/10 Trust replaced contracts, sped up decisions, and al-
+ []
+
+
 
 [20]
 
-[21]
+[21])
+No file luck.ind.
+
 
 [22]
 
@@ -1197,180 +1241,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 27--28
 
 [24]
 
-[25]
-
-[26]
-
-[27]
-
-[28]
-
-[29]
-
-[30]
-
-[31]
-
-[32]
-
-[33]
-
-[34]
-
-[35]
-
-[36]
-
-[37]
-
-[38]
-
-[39]
-
-[40]
-
-[41]
-
-[42]
-
-[43]
-
-[44]
-
-[45]
-
-[46]
-
-[47]
-
-[48]
-
-[49]
-
-[50]
-
-[51]
-
-[52]
-Underfull \hbox (badness 4752) in paragraph at lines 1934--1935
-[]\TU/JyutcitziWithSourceHanSerifTCRegular(0)/m/it/10 I [] [] [] [] [] [] []!I [] [] [] [] [] [] []!!I [] [] [] [] [] [] []!!!I [] [] [] [] [] [] []!!!!I
- []
-
-
-
-[53]
-
-[54]
-
-[55]
-
-[56]
-
-[57]
-
-[58]
-
-[59]
-
-[60]
-
-[61]
-
-[62]
-
-[63]
-
-[64]
-
-[65]
-
-[66]
-
-[67]
-
-[68]
-
-[69]
-
-[70]
-
-[71]
-
-[72]
-
-[73]
-
-[74]
-
-[75]
-
-[76]
-
-[77]
-
-[78]
-
-[79]
-
-[80]
-
-[81]
-
-[82]
-
-[83]
-
-[84]
-
-[85]
-
-[86]
-
-[87]
-
-[88]
-
-[89]
-
-[90]
-
-[91]
-
-[92]
-
-[93]
-
-[94]
-
-[95]
-
-[96]
-
-[97]
-
-[98]
-
-[99]
-
-[100]
-
-[101]
-
-[102]
-
-[103]
-
-[104]
-
-[105]) (out/book-lawyer-lawyer.ind)
-
-[106]
-
-[107]
-
-[108]
-
-[109] (out/book-lawyer-lawyer.aux)
+[25] (out/luck.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2022/08/05>
@@ -1381,12 +1252,12 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
  ) 
 Here is how much of TeX's memory you used:
- 32125 strings out of 473832
- 786008 string characters out of 5729481
- 1331647 words of memory out of 5000000
- 54614 multiletter control sequences out of 15000+600000
- 570935 words of font info for 115 fonts, out of 8000000 for 9000
+ 31572 strings out of 473832
+ 749230 string characters out of 5729481
+ 1263794 words of memory out of 5000000
+ 54076 multiletter control sequences out of 15000+600000
+ 569244 words of font info for 108 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 121i,12n,123p,2381b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 121i,11n,123p,593b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on out/book-lawyer-lawyer.pdf (109 pages).
+Output written on out/luck.pdf (25 pages).
